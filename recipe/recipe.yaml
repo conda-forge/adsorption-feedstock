@@ -22,9 +22,9 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - arrayff >=0.0.2
+    - arrayff >=0.2
     - ase <=3.29
-    - graphatoms >=3.0
+    - graphatoms >=4.0
     - hydra-core >=1.1
     - joblib
     - numpy
