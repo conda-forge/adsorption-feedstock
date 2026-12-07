@@ -1,5 +1,5 @@
 context:
-  version: "0.3.1"
+  version: "0.3.2"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/Adsorption/releases/download/v${{ version }}/adsorption-${{ version }}.tar.gz
-  sha256: f5472e7fabeafbee3b5c20c9c96881ec21f9040e8964807edc3da601b03e8c81
+  sha256: fb2e1de900ac8df7d73eec5b0a3d7a650dd7142291f2a323612e833d8a4d2528
 
 build:
   noarch: python
@@ -22,9 +22,9 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - arrayff >=0.0.2
+    - arrayff >=0.2
     - ase <=3.29
-    - graphatoms >=3.0
+    - graphatoms >=4.0
     - hydra-core >=1.1
     - joblib
     - numpy
