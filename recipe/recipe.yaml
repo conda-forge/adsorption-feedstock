@@ -1,5 +1,5 @@
 context:
-  version: "0.4.0"
+  version: "0.4.1"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/Adsorption/releases/download/v${{ version }}/adsorption-${{ version }}.tar.gz
-  sha256: 598d2f1ffa3390195f5d11a66abc40d37ad0e55ec81cc3a3d2432a20a18098b3
+  sha256: 401062093a0aaed6a2d455d58e45d92c3f37f2d588597e341ea13c21ec520d3f
 
 build:
   noarch: python
